@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#725817">
+    <title>Alexein Perfumería Exclusiva</title>
+    <link rel="icon" type="image/png" href="imagenes/ALEXEIN PNG FINAL.png">
+    <link rel="apple-touch-icon" href="imagenes/ALEXEIN PNG FINAL.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="/imagenes/ALEXEIN PNG FINAL.png" alt="Logo Alexein" class="header-logo">
+        </div>
+    </header>
+
+    <main>
+        <section class="company-info">
+            <div class="info-container">
+                
+                <p>Nuestros perfumes son cuidadosamente seleccionados y adquiridos a través de distribuidores autorizados, garantizando su autenticidad y calidad.<br> <br>
+                      
+                    En ALEXEIN, nos comprometemos a ofrecer solo fragancias originales para brindarte una experiencia única y exclusiva. <br></p>
+                <button>Ver catalogo</button>
+                <p class="schedule">Envios a Todo Colombia<br>Lunes a sabados: 9 am - 7pm</p>
+                <div class="social-links">
+                    <a href="https://wa.me/+573044434394" target="_blank" class="social-icon whatsapp-link">
+                        <i class="bi bi-whatsapp"></i>
+                        <span>304 443 4394</span>
+                    </a>
+                    <a href="https://instagram.com/alexein_perfumeriae" target="_blank" class="social-icon instagram-link">
+                        <i class="bi bi-instagram"></i>
+                        <span>@alexein_perfumeriae</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="slider-section">
+            <div class="slider">
+                <div class="slider-content">
+                    <div class="slide">
+                        <img src="/imagenes/addi3cuotas.webp" alt="ADDI 3 cuotas sin interés">
+                    </div>
+                    <div class="slide">
+                        <img src="/img/adii.webp" alt="Financiación con ADDI">
+                        <a href="https://co.addi.com/" target="_blank" class="addi-button">
+                            Verificar cupo
+                        </a>
+                    </div>
+                </div>
+                <button class="slider-btn prev">❮</button>
+                <button class="slider-btn next">❯</button>
+            </div>
+        </section>
+
+    
+
+        <section class="filters-section" id="filters">
+            <div class="filters-header">
+                <h2>Filtrar por:</h2>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Buscar perfume..." class="search-input">
+                    <button class="search-button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="brand-filters">
+                <button class="filter-btn active" data-brand="todos">TODOS</button>
+                <button class="filter-btn" data-brand="AFNAN">AFNAN</button>
+                <button class="filter-btn" data-brand="ahli">AHLI</button>
+                <button class="filter-btn" data-brand="ALHARAMAIN">AL HARAMAIN</button>
+                <button class="filter-btn" data-brand="ARIANAGRANDE">ARIANA GRANDE</button>
+                <button class="filter-btn" data-brand="bhahara">BHARARA</button>
+                <button class="filter-btn" data-brand="blackoud">BLACKOUD</button>
+                <button class="filter-btn" data-brand="BOND">BOND</button>
+                <button class="filter-btn" data-brand="ck">CALVIN KLEIN</button>
+                <button class="filter-btn" data-brand="CAROLINAHERRERA">CAROLINA HERRERA</button>
+                <button class="filter-btn" data-brand="CHANEL">CHANEL</button>
+                <button class="filter-btn" data-brand="CLUBDENUIT">CLUB DE NUIT</button>
+                <button class="filter-btn" data-brand="CREED">CREED</button>
+                <button class="filter-btn" data-brand="devier">DEVIER</button>
+                <button class="filter-btn" data-brand="DIOR">DIOR</button>
+                <button class="filter-btn" data-brand="DOLCEGABBANA">DOLCE GABBANA</button>
+                <button class="filter-btn" data-brand="gevill">GEVILL</button>
+                <button class="filter-btn" data-brand="GIORGIOARMANI">GIORGIO ARMANI</button>
+                <button class="filter-btn" data-brand="ilmin">ILMIN</button>
+                <button class="filter-btn" data-brand="ISSEYMIYAKE">ISSEY MIYAKE</button>
+                <button class="filter-btn" data-brand="JEANPAULGAULTIER">JEAN PAUL GAULTIER</button>
+                <button class="filter-btn" data-brand="lattafa">LATTAFA</button>
+                <button class="filter-btn" data-brand="maison">MAISON ALHAMBRA</button>
+                <button class="filter-btn" data-brand="MANCERA">MANCERA</button>
+                <button class="filter-btn" data-brand="montale">MONTALE</button>
+                <button class="filter-btn" data-brand="PACORABBANE">PACO RABBANE</button>
+                <button class="filter-btn" data-brand="PARFUMSDEMARLY">PARFUMS DE MARLY</button>
+                <button class="filter-btn" data-brand="TOMFORD">TOM FORD</button>
+                <button class="filter-btn" data-brand="VALENTINO">VALENTINO</button>
+                <button class="filter-btn" data-brand="VERSACE">VERSACE</button>
+                <button class="filter-btn" data-brand="XERJOFF">XERJOFF</button>
+            </div>
+            <div class="brand-logo-container"></div>
+        </section>
+
+        <section class="products-section">
+            <div class="products-grid"></div>
+            <!-- Botón volver a filtros -->
+            <button class="scroll-top-btn" onclick="document.getElementById('filters').scrollIntoView({behavior: 'smooth'})">
+                <i class="bi bi-arrow-up"></i>
+            </button>
+        </section>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/+573044434394" target="_blank" class="floating-whatsapp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <section class="addi-section">
+        <div class="addi-container">
+            <div class="addi-content">
+                <div class="addi-text">
+                    <div class="addi-header">
+                        <h2 class="highlight">Financia tu</h2>
+                        <h2 class="highlight">compra con ADDI</h2>
+                    </div>
+                    <p class="addi-description">Compra ahora y paga después con ADDI</p>
+                    <div class="addi-benefits-container">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="bi bi-wallet2"></i>
+                            </div>
+                            <p>Sin tarjeta de crédito</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="bi bi-lightning-charge-fill"></i>
+                            </div>
+                            <p>Aprobación inmediata</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="bi bi-calendar3"></i>
+                            </div>
+                            <p>Cuotas fijas mensuales</p>
+                        </div>
+                    </div>
+                    <div class="addi-button-container">
+                        <a href="https://co.addi.com/" target="_blank" class="addi-button">
+                            Verificar cupo
+                        </a>
+                    </div>
+                </div>
+                <div class="addi-image">
+                    <img src="/img/adii.webp" alt="ADDI Logo" class="addi-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands-section">
+        <h2 class="brands-title">NUESTRAS MARCAS DESTACADAS</h2>
+        <div class="brands-slider">
+            <div class="brands-slider-track">
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoArmani.png" alt="Giorgio Armani">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/addi2.png" alt="ADDI">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoChanel.png" alt="Chanel">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoDior.png" alt="Dior">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoCarolinaHerrera.png" alt="Carolina Herrera">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoMancera.png" alt="Mancera">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoValentino.png" alt="Valentino">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoIseeyMiyake.png" alt="Issey Miyake">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoVersace.png" alt="Versace">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoTomFOrd.png" alt="Tom Ford">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoPacoRabanne.png" alt="Paco Rabanne">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoParfumDeMarly.png" alt="Parfums de Marly">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoMontale.png" alt="Montale">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoLattafa.png" alt="Lattafa">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoCreed.png" alt="Creed">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoBond.png" alt="Bond">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoAriana.png" alt="Ariana Grande">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoAfnam.png" alt="Afnan">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoAlharamain.jpeg" alt="Al Haramain">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoClubDENuit.jpeg" alt="Club de Nuit">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/LogoJanPaul.jpeg" alt="Jean Paul Gaultier">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoCalvinKlein.png" alt="ck">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoBlackout.png" alt="blackout">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoGevill.png" alt="gevill">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoDevier.jpeg" alt="devier">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoXerjofft.png" alt="xerjoff">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoDG.png" alt="dg">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoIlmin.png" alt="ilmin">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/bahraraLogo.png" alt="bharara">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/ahliLogo.webp" alt="ahli">
+                </div>
+                <div class="brand-slide">
+                    <img src="/imagenes/logos/logoMaison.png" alt="maisonAlhambra">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-slogan">
+                <h2 class="footer-title">Donde el lujo</h2>
+                <h3 class="footer-subtitle">se transforma en</h3>
+                <p class="footer-elegant">fragancia</p>
+            </div>
+            <div class="footer-contact">
+                <a href="https://wa.me/+573044434394" class="contact-item">
+                    <i class="bi bi-whatsapp"></i>
+                    304 443 4394
+                </a>
+                <a href="https://instagram.com/alexein_perfumeriae" class="contact-item">
+                    <i class="bi bi-instagram"></i>
+                    alexein_perfumeriae
+                </a>
+            </div>
+        </div>
+        <div class="footer-logo">
+            <img src="/imagenes/ALEXEIN PNG FINAL.png" alt="Alexein Logo">
+        </div>
+        <!-- Botón volver arriba en footer -->
+        <button class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
